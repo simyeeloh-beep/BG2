@@ -1,0 +1,69 @@
+body{
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #fefefe;
+}
+
+header {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+
+    background-color: transparent;
+}
+
+.header-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: 0;
+}
+
+.overlay {
+    position: relative;
+    z-index: 2;
+}
+
+.overlay h1, .overlay p {
+    text-shadow: 0 0 10px black;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 0;
+    background-color: #fff;
+}
+
+.nav-bubble {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+    background-color: #5d9cec; /* Default background */
+    font-weight: bold;
+    font-size: 1em;
+    
+    /* Perfect bubble shape: matching width and height, fully rounded */
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    
+    border: 2px solid #7ae7e7; /* Cyan outline */
+    box-shadow: 0 0 10px rgba(122, 231, 231, 0.5); /* Soft glow */
+    transition: all 0.3s ease;
+}
+
+.nav-bubble:hover {
+    background-color: #7ae7e7;
+    color: #333;
+    transform: scale(1.1);
+}
